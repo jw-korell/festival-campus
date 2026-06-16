@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Festival Campus - 대학 축제 정보 통합 플랫폼</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="대학 축제 일정, 아티스트 라인업, 학과 주점 정보, 실시간 캠퍼스 지도 및 즐겨찾기까지! 대학 축제의 모든 정보를 Festival Campus에서 한눈에 확인하세요.">
+  <meta name="keywords" content="대학축제, 대동제, 입실렌티, 축제일정, 축제라인업, 대학주점, 축제지도, Festival Campus">
+  <meta property="og:title" content="Festival Campus - 대학 축제 정보 통합 플랫폼">
+  <meta property="og:description" content="대학 축제의 모든 정보를 한곳에서 쉽고 편리하게 확인하세요!">
+  <meta property="og:type" content="website">
+  
+  <!-- FontAwesome Icons & Google Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header & Desktop Navigation -->
+  <header>
+    <a href="#" class="logo" onclick="switchTab('home'); return false;">
+      <span class="logo-icon">🐯</span>
+      <span class="logo-text">FESTIVAL CAMPUS</span>
+    </a>
+    <nav class="nav-desktop">
+      <a class="nav-link active" data-tab="home" onclick="switchTab('home')">홈</a>
+      <a class="nav-link" data-tab="schedule" onclick="switchTab('schedule')">축제 일정</a>
+      <a class="nav-link" data-tab="artists" onclick="switchTab('artists')">아티스트</a>
+      <a class="nav-link" data-tab="pubs" onclick="switchTab('pubs')">학과 주점</a>
+      <a class="nav-link" data-tab="map" onclick="switchTab('map')">축제 지도</a>
+      <a class="nav-link" data-tab="favorites" onclick="switchTab('favorites')">즐겨찾기</a>
+    </nav>
+  </header>
+
+  <!-- Main Workspace -->
+  <main>
+    
+    <!-- 1. 홈 화면 (Home Tab) -->
+    <section id="tab-home" class="tab-content active">
+      <div class="hero-banner">
+        <span class="hero-tag">KU 대동제 2026</span>
+        <h1 class="hero-title">청춘의 함성,<br>다시 하나 되는 우리!</h1>
+        <p class="hero-desc">공연 라인업, 학과 주점, 인터랙티브 지도를 한눈에 만나보세요.</p>
+      </div>
+
+      <!-- Quick Menu Navigation -->
+      <div class="quick-menu">
+        <div class="quick-card glass-panel" onclick="switchTab('schedule')">
+          <div class="quick-icon"><i class="fa-regular fa-calendar-days"></i></div>
+          <div class="quick-title">축제 일정</div>
+          <div class="quick-desc">날짜/시간별 타임라인</div>
+        </div>
+        <div class="quick-card glass-panel" onclick="switchTab('artists')">
+          <div class="quick-icon"><i class="fa-solid fa-microphone-lines"></i></div>
+          <div class="quick-title">아티스트</div>
+          <div class="quick-desc">초청 라인업 & 시간</div>
+        </div>
+        <div class="quick-card glass-panel" onclick="switchTab('pubs')">
+          <div class="quick-icon"><i class="fa-solid fa-beer-mug-empty"></i></div>
+          <div class="quick-title">학과 주점</div>
+          <div class="quick-desc">학과별 메뉴 및 혼잡도</div>
+        </div>
+        <div class="quick-card glass-panel" onclick="switchTab('map')">
+          <div class="quick-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+          <div class="quick-title">축제 지도</div>
+          <div class="quick-desc">무대 및 편의시설 위치</div>
+        </div>
+      </div>
+
+      <!-- Today Highlights -->
+      <h2 class="home-section-title">오늘의 주요 행사 <span>✨</span></h2>
+      <div id="home-highlights" class="highlight-container">
+        <!-- JS로 동적 렌더링 예정 -->
+      </div>
+    </section>
+
+    <!-- 2. 축제 일정 탭 (Schedule Tab) -->
+    <section id="tab-schedule" class="tab-content">
+      <div class="section-header">
+        <h2 class="section-title">📅 <span>축제 일정 조회</span></h2>
+        <p class="section-desc">날짜별, 시간별로 준비된 다채로운 축제 행사를 확인하세요.</p>
+      </div>
+
+      <!-- Date Filters -->
+      <div class="filter-tabs">
+        <button class="filter-btn active" onclick="filterSchedule('all')">전체 일정</button>
+        <button class="filter-btn" onclick="filterSchedule('day1')">Day 1 (6/24)</button>
+        <button class="filter-btn" onclick="filterSchedule('day2')">Day 2 (6/25)</button>
+        <button class="filter-btn" onclick="filterSchedule('day3')">Day 3 (6/26)</button>
+      </div>
+
+      <!-- Timeline Structure -->
+      <div id="schedule-timeline" class="timeline">
+        <!-- JS로 동적 렌더링 예정 -->
+      </div>
+    </section>
+
+    <!-- 3. 아티스트 탭 (Artists Tab) -->
+    <section id="tab-artists" class="tab-content">
+      <div class="section-header">
+        <h2 class="section-title">🎸 <span>아티스트 라인업</span></h2>
+        <p class="section-desc">캠퍼스를 뜨겁게 달굴 초청 아티스트들의 공연 정보와 즐겨찾기 목록입니다.</p>
+      </div>
+
+      <div id="artists-grid" class="grid-container">
+        <!-- JS로 동적 렌더링 예정 -->
+      </div>
+    </section>
+
+    <!-- 4. 주점 탭 (Pubs Tab) -->
+    <section id="tab-pubs" class="tab-content">
+      <div class="section-header">
+        <h2 class="section-title">🍻 <span>학과 주점 정보</span></h2>
+        <p class="section-desc">각 학과별로 준비한 이색 안주와 실시간 대기 현황을 확인해 보세요.</p>
+      </div>
+
+      <div class="search-filter-bar">
+        <div class="search-input-wrapper">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="pub-search" class="search-input" placeholder="학과명 또는 메뉴(감자전, 소시지 등)를 검색하세요..." oninput="handlePubSearch()">
+        </div>
+        <div class="pub-filters">
+          <button class="filter-btn active" onclick="filterPubs('all')">전체 주점</button>
+          <button class="filter-btn" onclick="filterPubs('normal')">🟢 여유</button>
+          <button class="filter-btn" onclick="filterPubs('busy')">🔥 혼잡</button>
+          <button class="filter-btn" onclick="filterPubs('waiting')">🚨 대기중</button>
+        </div>
+      </div>
+
+      <div id="pubs-grid" class="grid-container">
+        <!-- JS로 동적 렌더링 예정 -->
+      </div>
+    </section>
+
+    <!-- 5. 지도 탭 (Map Tab) -->
+    <section id="tab-map" class="tab-content">
+      <div class="section-header">
+        <h2 class="section-title">🗺️ <span>축제 지도</span></h2>
+        <p class="section-desc">무대 위치, 주점거리, 편의시설 및 화장실 위치를 실시간 지도로 확인하세요.</p>
+      </div>
+
+      <div class="map-layout">
+        <!-- Interactive SVG Map Area -->
+        <div class="map-wrapper glass-panel" id="campus-map-container">
+          <!-- Campus mini map drawing with SVG -->
+          <svg class="campus-map-svg" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="map-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#0a0e23" />
+                <stop offset="100%" stop-color="#12183a" />
+              </linearGradient>
+              <linearGradient id="green-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#0e2a27" />
+                <stop offset="100%" stop-color="#061816" />
+              </linearGradient>
+            </defs>
+            
+            <!-- Map background -->
+            <rect width="800" height="600" rx="16" fill="url(#map-bg)" />
+            
+            <!-- Greenery Zones (애기능, 중앙광장 잔디 등) -->
+            <path d="M 600,350 C 650,320 750,380 750,480 C 750,550 620,550 600,480 Z" fill="url(#green-grad)" class="map-greenery" />
+            <path d="M 320,120 C 380,80 480,100 480,180 C 460,240 340,220 320,180 Z" fill="url(#green-grad)" class="map-greenery" />
+            <rect x="350" y="380" width="100" height="150" rx="20" fill="url(#green-grad)" class="map-greenery" />
+            
+            <!-- Main Roads (캠퍼스 주요 도로) -->
+            <path d="M 100,200 L 400,200 L 400,500 L 700,500 M 400,200 L 650,300 L 600,500" class="map-bg-road" />
+            <path d="M 100,200 L 400,200 L 400,500 L 700,500 M 400,200 L 650,300 L 600,500" class="map-bg-road-inner" />
+            <path d="M 220,100 L 220,500 M 150,350 L 550,350" class="map-bg-road" />
+            <path d="M 220,100 L 220,500 M 150,350 L 550,350" class="map-bg-road-inner" />
+            
+            <!-- Campus Buildings (상징적 빌딩 그래픽) -->
+            <!-- 본관/중앙도서관 크림슨 감성 고딕 스타일 모티브 -->
+            <rect x="360" y="50" width="80" height="60" rx="4" class="map-building" />
+            <polygon points="400,20 380,50 420,50" fill="#2e3970" />
+            <text x="400" y="85" fill="#a0aec0" font-size="10" text-anchor="middle" font-family="sans-serif">대학 본관</text>
+            
+            <!-- 학생회관 -->
+            <rect x="80" y="250" width="90" height="50" rx="4" class="map-building" />
+            <text x="125" y="280" fill="#a0aec0" font-size="10" text-anchor="middle" font-family="sans-serif">학생회관</text>
+
+            <!-- 이공계 애기능관 -->
+            <rect x="650" y="250" width="90" height="50" rx="4" class="map-building" />
+            <text x="695" y="280" fill="#a0aec0" font-size="10" text-anchor="middle" font-family="sans-serif">애기능관</text>
+          </svg>
+          
+          <!-- Interactive HTML Pins overlays dynamically added from Javascript -->
+          <div id="map-pins-container"></div>
+        </div>
+
+        <!-- Marker Info Display Panel -->
+        <div class="glass-panel map-info-panel" id="map-info-panel">
+          <div class="map-info-placeholder">
+            <i class="fa-solid fa-location-crosshairs"></i>
+            <p>지도상의 마커를 클릭하시면<br>상세 정보 및 관련 주점/행사를 확인하실 수 있습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 즐겨찾기 탭 (Favorites Tab) -->
+    <section id="tab-favorites" class="tab-content">
+      <div class="section-header">
+        <h2 class="section-title">💖 <span>내 즐겨찾기</span></h2>
+        <p class="section-desc">내가 북마크한 관심 아티스트와 행사 일정을 모아서 관리합니다.</p>
+      </div>
+
+      <div class="fav-section">
+        <h3 class="fav-subtitle"><i class="fa-regular fa-star"></i> 관심 아티스트</h3>
+        <div id="fav-artists-grid" class="grid-container">
+          <!-- 즐겨찾기 아티스트 카드 렌더링 -->
+        </div>
+      </div>
+
+      <div class="fav-section" style="margin-top: 3rem;">
+        <h3 class="fav-subtitle"><i class="fa-regular fa-calendar-check"></i> 저장한 행사 일정</h3>
+        <div id="fav-events-timeline" class="timeline">
+          <!-- 즐겨찾기 일정 카드 렌더링 -->
+        </div>
+      </div>
+      
+      <div id="fav-empty-view" class="fav-empty glass-panel" style="display: none;">
+        <i class="fa-solid fa-heart-crack" style="color: var(--neon-pink);"></i>
+        <p>아직 저장한 즐겨찾기 항목이 없습니다.</p>
+        <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.4rem;">아티스트나 일정 카드에서 하트(❤️) 버튼을 눌러보세요!</p>
+        <button class="fav-empty-btn" onclick="switchTab('artists')">아티스트 보러가기</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Mobile Floating Bottom Navigation -->
+  <div class="nav-mobile">
+    <div class="nav-mobile-item active" data-tab="home" onclick="switchTab('home')">
+      <i class="fa-solid fa-house"></i>
+      <span>홈</span>
+    </div>
+    <div class="nav-mobile-item" data-tab="schedule" onclick="switchTab('schedule')">
+      <i class="fa-solid fa-calendar-days"></i>
+      <span>일정</span>
+    </div>
+    <div class="nav-mobile-item" data-tab="artists" onclick="switchTab('artists')">
+      <i class="fa-solid fa-microphone-lines"></i>
+      <span>아티스트</span>
+    </div>
+    <div class="nav-mobile-item" data-tab="pubs" onclick="switchTab('pubs')">
+      <i class="fa-solid fa-beer-mug-empty"></i>
+      <span>주점</span>
+    </div>
+    <div class="nav-mobile-item" data-tab="map" onclick="switchTab('map')">
+      <i class="fa-solid fa-map-location-dot"></i>
+      <span>지도</span>
+    </div>
+    <div class="nav-mobile-item" data-tab="favorites" onclick="switchTab('favorites')">
+      <i class="fa-solid fa-heart"></i>
+      <span>보관함</span>
+    </div>
+  </div>
+
+  <!-- Common Details Overlay Modal -->
+  <div id="modal-overlay" class="modal-overlay" onclick="closeModal(event)">
+    <div class="modal-container glass-panel" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <button class="modal-close-btn" onclick="closeModalDirect()"><i class="fa-solid fa-xmark"></i></button>
+        <img id="modal-img" class="modal-header-img" src="" alt="Detail Header">
+        <div class="modal-header-overlay"></div>
+      </div>
+      <div class="modal-body" id="modal-body-content">
+        <!-- Dynamic Modal Content -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Static Database & Application Logic Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
